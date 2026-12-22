@@ -81,7 +81,7 @@
     "cohere": "^1.1.1",
     "cohere-ai": "^7.14.0",
     "cors": "^2.8.5",
-    "cron-parser": "^4.9.0",
+    "cron-parser": "^5.10.1",
     "date-fns": "^3.6.0",
     "dotenv": "^16.3.1",
     "dotenv-cli": "^7.4.2",
